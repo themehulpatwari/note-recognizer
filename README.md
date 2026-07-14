@@ -106,6 +106,8 @@ python -m noterec --device 2
 
 - **[3Blue1Brown — But what is the Fourier Transform?](https://www.youtube.com/watch?v=spUNpyF58BY)**
   — the best explanation of going from time to frequency.
+- **[3Blue1Brown — But what is a Fourier series?](https://www.youtube.com/watch?v=r6sGWTCMz2k)**
+  — from heat flow to drawing with circles; great intuition for how waves add up.
 - **[The YIN paper](http://audition.ens.fr/adc/pdf/2002_JASA_YIN.pdf)**
   (de Cheveigné & Kawahara, 2002) — where the algorithm comes from.
 - **[Wiener–Khinchin theorem](https://en.wikipedia.org/wiki/Wiener%E2%80%93Khinchin_theorem)**
